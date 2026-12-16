@@ -1,20 +1,6 @@
-# Backend Engineer Handbook
+# Backend engineering handbook
 
-A personal, continuously-expanding reference covering everything expected of an entry-level backend
-engineer — networking fundamentals up through system design vocabulary, security, and interview prep.
-
-Built while working through real projects ([AuthForge](https://github.com/ali0786mehdi) — an
-auth API, and Nexora — a real-time chat platform with Redis-backed horizontal scaling), so most topics
-tie theory back to actual working code rather than staying abstract.
-
-## How this repo is organized
-
-Each topic lives in its own folder under `topics/`, as a self-contained `README.md`. Every topic file
-follows the same structure:
-- **Why it matters** — the practical reason this concept exists
-- **Core concepts** — the actual content, with examples
-- **Common interview questions** — what actually gets asked about this topic
-- **Further reading** — where to go deeper
+These are my study notes on 20 backend topics. Some sections are interview practice. For code examples, start with the [AuthForge session tests](https://github.com/ali0786mehdi/Authforge/blob/main/tests/storage.integration.test.js) and [Nexora chat tests](https://github.com/ali0786mehdi/Nexora/blob/main/test/chat.mjs).
 
 ## Topics
 
@@ -46,13 +32,3 @@ follows the same structure:
 - New to a topic entirely: read top to bottom.
 - Reviewing before an interview: jump straight to the "Common interview questions" section of each file.
 - Something you already know cold from a project: skim for the vocabulary/framing, skip the basics.
-
-## Status
-
-This is a living document — topics get expanded as gaps get closed. Not everything here reflects
-things I've built yet; some topics are noted as "not yet implemented in a real project" intentionally,
-rather than pretending otherwise.
-
-## License
-
-MIT — use, fork, and adapt freely.
